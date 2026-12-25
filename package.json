@@ -1,0 +1,42 @@
+{
+  "name": "plotbed-gcode-check",
+  "version": "1.0.0",
+  "description": "Zero-dependency offline G-code safety auditor for 3D printer pen plotting (zero-heat, zero-extrusion, 2-stage homing, Z+15mm dry-run & 14-printer exclusion-zone checks).",
+  "type": "module",
+  "main": "./check-gcode.mjs",
+  "exports": "./check-gcode.mjs",
+  "bin": {
+    "plotbed-gcode-check": "./check-gcode.mjs"
+  },
+  "files": [
+    "check-gcode.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/check-gcode.test.mjs",
+    "list-profiles": "node check-gcode.mjs --list-profiles"
+  },
+  "keywords": [
+    "3d-printer",
+    "pen-plotter",
+    "gcode",
+    "safety",
+    "bambu-lab",
+    "prusa",
+    "ender-3",
+    "klipper",
+    "marlin",
+    "cli"
+  ],
+  "author": "DeepFundAI / PlotBed Studio <support@deepfundai.com>",
+  "license": "MIT",
+  "homepage": "https://plot.deepfundai.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DeepFundAI/plotbed-gcode-check.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
